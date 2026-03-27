@@ -1,0 +1,684 @@
+[2026-03-24 22:30:55] [memory.database   ] [INFO   ] Database initialized: C:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-24 22:34:46] [exec.executor     ] [INFO   ] Initializing executor — registering commands...
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'open_application' -> open_application
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'close_application' -> close_application
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'kill_process' -> kill_process
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'create_file' -> create_file
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'delete_file' -> delete_file
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'delete_folder' -> delete_folder
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'copy_file' -> copy_file
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'move_file' -> move_file
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'list_files' -> list_files
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'system_shutdown' -> system_shutdown
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'system_restart' -> system_restart
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'system_sleep' -> system_sleep
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'system_lock' -> system_lock
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'volume_set' -> volume_set
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'volume_mute' -> volume_mute
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'get_system_info' -> get_system_info
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'get_time' -> get_time
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'take_screenshot' -> take_screenshot
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'empty_recycle_bin' -> empty_recycle_bin
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'open_url' -> open_url
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'search_web' -> search_web
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'play_youtube' -> play_youtube
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'respond' -> respond_command
+[2026-03-24 22:34:47] [exec.executor     ] [INFO   ] Registered 23 actions: ['open_application', 'close_application', 'kill_process', 'create_file', 'delete_file', 'delete_folder', 'copy_file', 'move_file', 'list_files', 'system_shutdown', 'system_restart', 'system_sleep', 'system_lock', 'volume_set', 'volume_mute', 'get_system_info', 'get_time', 'take_screenshot', 'empty_recycle_bin', 'open_url', 'search_web', 'play_youtube', 'respond']
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'tell_joke' -> tell_joke
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'coin_flip' -> coin_flip
+[2026-03-24 22:34:47] [core.command_schema] [DEBUG  ] Registered action: 'roll_dice' -> roll_dice
+[2026-03-24 22:34:47] [plugins.loader    ] [INFO   ] Loaded plugin: sample_plugin
+[2026-03-24 22:34:47] [plugins.loader    ] [INFO   ] Loaded 1 plugin(s)
+[2026-03-24 22:34:47] [core.validator    ] [WARNING] BLOCKED: Action 'format_drive' is blocked for safety reasons.
+[2026-03-24 22:34:47] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'open chrome'
+[2026-03-24 22:34:47] [ai.classifier     ] [DEBUG  ] Classified as complex_reasoning: 'explain quantum computing'
+[2026-03-24 22:34:47] [ai.classifier     ] [DEBUG  ] Classified as conversational: 'hello jarvis'
+[2026-03-24 22:34:47] [memory.database   ] [INFO   ] Database initialized: c:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-25 16:22:20] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 16:22:20] [jarvis.main       ] [INFO   ]   JARVIS v1.0.0 — Initializing...
+[2026-03-25 16:22:20] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 16:22:20] [exec.executor     ] [INFO   ] Initializing executor — registering commands...
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'open_application' -> open_application
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'close_application' -> close_application
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'kill_process' -> kill_process
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'create_file' -> create_file
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'delete_file' -> delete_file
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'delete_folder' -> delete_folder
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'copy_file' -> copy_file
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'move_file' -> move_file
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'list_files' -> list_files
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'system_shutdown' -> system_shutdown
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'system_restart' -> system_restart
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'system_sleep' -> system_sleep
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'system_lock' -> system_lock
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'volume_set' -> volume_set
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'volume_mute' -> volume_mute
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'get_system_info' -> get_system_info
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'get_time' -> get_time
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'take_screenshot' -> take_screenshot
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'empty_recycle_bin' -> empty_recycle_bin
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'open_url' -> open_url
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'search_web' -> search_web
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'play_youtube' -> play_youtube
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'respond' -> respond_command
+[2026-03-25 16:22:20] [exec.executor     ] [INFO   ] Registered 23 actions: ['open_application', 'close_application', 'kill_process', 'create_file', 'delete_file', 'delete_folder', 'copy_file', 'move_file', 'list_files', 'system_shutdown', 'system_restart', 'system_sleep', 'system_lock', 'volume_set', 'volume_mute', 'get_system_info', 'get_time', 'take_screenshot', 'empty_recycle_bin', 'open_url', 'search_web', 'play_youtube', 'respond']
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'tell_joke' -> tell_joke
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'coin_flip' -> coin_flip
+[2026-03-25 16:22:20] [core.command_schema] [DEBUG  ] Registered action: 'roll_dice' -> roll_dice
+[2026-03-25 16:22:20] [plugins.loader    ] [INFO   ] Loaded plugin: sample_plugin
+[2026-03-25 16:22:20] [plugins.loader    ] [INFO   ] Loaded 1 plugin(s)
+[2026-03-25 16:22:20] [memory.database   ] [INFO   ] Database initialized: C:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-25 16:22:20] [jarvis.main       ] [INFO   ] Memory system initialized
+[2026-03-25 16:22:20] [voice.tts         ] [INFO   ] TTS worker started
+[2026-03-25 16:22:20] [jarvis.main       ] [INFO   ] TTS engine started
+[2026-03-25 16:22:23] [voice.tts         ] [INFO   ] TTS engine initialized
+[2026-03-25 16:22:25] [ai.local_llm      ] [INFO   ] Ollama available with model: mistral
+[2026-03-25 16:22:25] [ai.cloud_llm      ] [INFO   ] Gemini API key not configured
+[2026-03-25 16:22:25] [jarvis.main       ] [INFO   ] Local LLM (Ollama): ✓ Available
+[2026-03-25 16:22:25] [jarvis.main       ] [INFO   ] Cloud LLM (Gemini): ✗ Not available
+[2026-03-25 16:22:25] [ui.tray_icon      ] [INFO   ] System tray initialized
+[2026-03-25 16:22:25] [voice.wake_word   ] [INFO   ] Porcupine not configured — wake word detection disabled. Use Ctrl+Shift+J or microphone button instead.
+[2026-03-25 16:22:29] [jarvis.main       ] [INFO   ] JARVIS is ready!
+[2026-03-25 16:22:29] [jarvis.main       ] [INFO   ] Press ctrl+shift+j to toggle assistant
+[2026-03-25 16:22:29] [jarvis.main       ] [INFO   ] Global hotkey registered: ctrl+shift+j
+[2026-03-25 16:23:02] [ai.classifier     ] [DEBUG  ] Classified as conversational: 'hello'
+[2026-03-25 16:23:02] [ai.engine         ] [INFO   ] Intent: conversational for: 'hello'
+[2026-03-25 16:23:19] [ai.local_llm      ] [WARNING] Local LLM timed out
+[2026-03-25 16:23:19] [ai.engine         ] [DEBUG  ] Cloud LLM not available, skipping
+[2026-03-25 16:23:19] [voice.tts         ] [DEBUG  ] Queued speech: I'm having trouble connecting to my AI models. Please check 
+[2026-03-25 16:23:19] [voice.tts         ] [DEBUG  ] Speaking: I'm having trouble connecting to my AI models. Please check that Ollama is runni...
+[2026-03-25 16:31:00] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 16:31:00] [jarvis.main       ] [INFO   ]   JARVIS v1.0.0 — Initializing...
+[2026-03-25 16:31:00] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 16:31:00] [exec.executor     ] [INFO   ] Initializing executor — registering commands...
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'open_application' -> open_application
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'close_application' -> close_application
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'kill_process' -> kill_process
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'create_file' -> create_file
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'delete_file' -> delete_file
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'delete_folder' -> delete_folder
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'copy_file' -> copy_file
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'move_file' -> move_file
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'list_files' -> list_files
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'system_shutdown' -> system_shutdown
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'system_restart' -> system_restart
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'system_sleep' -> system_sleep
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'system_lock' -> system_lock
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'volume_set' -> volume_set
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'volume_mute' -> volume_mute
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'get_system_info' -> get_system_info
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'get_time' -> get_time
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'take_screenshot' -> take_screenshot
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'empty_recycle_bin' -> empty_recycle_bin
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'open_url' -> open_url
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'search_web' -> search_web
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'play_youtube' -> play_youtube
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'respond' -> respond_command
+[2026-03-25 16:31:00] [exec.executor     ] [INFO   ] Registered 23 actions: ['open_application', 'close_application', 'kill_process', 'create_file', 'delete_file', 'delete_folder', 'copy_file', 'move_file', 'list_files', 'system_shutdown', 'system_restart', 'system_sleep', 'system_lock', 'volume_set', 'volume_mute', 'get_system_info', 'get_time', 'take_screenshot', 'empty_recycle_bin', 'open_url', 'search_web', 'play_youtube', 'respond']
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'tell_joke' -> tell_joke
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'coin_flip' -> coin_flip
+[2026-03-25 16:31:00] [core.command_schema] [DEBUG  ] Registered action: 'roll_dice' -> roll_dice
+[2026-03-25 16:31:00] [plugins.loader    ] [INFO   ] Loaded plugin: sample_plugin
+[2026-03-25 16:31:00] [plugins.loader    ] [INFO   ] Loaded 1 plugin(s)
+[2026-03-25 16:31:00] [memory.database   ] [INFO   ] Database initialized: C:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-25 16:31:00] [jarvis.main       ] [INFO   ] Memory system initialized
+[2026-03-25 16:31:00] [voice.tts         ] [INFO   ] TTS worker started
+[2026-03-25 16:31:00] [jarvis.main       ] [INFO   ] TTS engine started
+[2026-03-25 16:31:00] [voice.tts         ] [INFO   ] TTS engine initialized
+[2026-03-25 16:31:02] [ai.local_llm      ] [INFO   ] Ollama available with model: mistral
+[2026-03-25 16:31:02] [ai.cloud_llm      ] [INFO   ] Gemini API key not configured
+[2026-03-25 16:31:02] [jarvis.main       ] [INFO   ] Local LLM (Ollama): ✓ Available
+[2026-03-25 16:31:02] [jarvis.main       ] [INFO   ] Cloud LLM (Gemini): ✗ Not available
+[2026-03-25 16:31:03] [ui.tray_icon      ] [INFO   ] System tray initialized
+[2026-03-25 16:31:03] [voice.wake_word   ] [INFO   ] Porcupine not configured — wake word detection disabled. Use Ctrl+Shift+J or microphone button instead.
+[2026-03-25 16:31:03] [jarvis.main       ] [INFO   ] JARVIS is ready!
+[2026-03-25 16:31:03] [jarvis.main       ] [INFO   ] Press ctrl+shift+j to toggle assistant
+[2026-03-25 16:31:03] [jarvis.main       ] [INFO   ] Global hotkey registered: ctrl+shift+j
+[2026-03-25 16:31:17] [ai.classifier     ] [DEBUG  ] Classified as conversational: 'hello'
+[2026-03-25 16:31:17] [ai.engine         ] [INFO   ] Intent: conversational for: 'hello'
+[2026-03-25 16:31:21] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "Hello! How can I assist you today?"
+}
+[2026-03-25 16:31:21] [voice.tts         ] [DEBUG  ] Queued speech: Hello! How can I assist you today?
+[2026-03-25 16:31:21] [voice.tts         ] [DEBUG  ] Speaking: Hello! How can I assist you today?...
+[2026-03-25 16:31:29] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'open youtube'
+[2026-03-25 16:31:29] [ai.engine         ] [INFO   ] Intent: simple_command for: 'open youtube'
+[2026-03-25 16:31:33] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_url",
+    "target": "https://www.youtube.com"
+}
+[2026-03-25 16:31:33] [core.router       ] [INFO   ] Routing command: open_url -> https://www.youtube.com
+[2026-03-25 16:31:33] [exec.web_automation] [INFO   ] Opened URL: https://www.youtube.com
+[2026-03-25 16:31:33] [core.router       ] [INFO   ] Command executed: open_url -> True
+[2026-03-25 16:31:33] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 16:31:33] [voice.tts         ] [DEBUG  ] Queued speech: Opened https://www.youtube.com
+[2026-03-25 16:31:33] [voice.tts         ] [DEBUG  ] Speaking: Opened https://www.youtube.com...
+[2026-03-25 16:32:05] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'open whatsapp and msg parth "hi"'
+[2026-03-25 16:32:05] [ai.engine         ] [INFO   ] Intent: conversational for: 'open whatsapp and msg parth "HI"'
+[2026-03-25 16:32:09] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "WhatsApp"
+}
+[2026-03-25 22:02:35] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'open elevenlabs'
+[2026-03-25 22:02:35] [ai.engine         ] [INFO   ] Intent: conversational for: 'open Elevenlabs'
+[2026-03-25 22:02:44] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "Elevenlabs"
+}
+[2026-03-25 22:02:44] [core.router       ] [INFO   ] Routing command: open_application -> Elevenlabs
+[2026-03-25 22:02:44] [exec.app_control  ] [INFO   ] Opened app via subprocess: elevenlabs
+[2026-03-25 22:02:44] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 22:02:44] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:02:44] [voice.tts         ] [DEBUG  ] Queued speech: Opened elevenlabs.
+[2026-03-25 22:02:44] [voice.tts         ] [DEBUG  ] Speaking: Opened elevenlabs....
+[2026-03-25 22:03:16] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'search elevenlabs in brower'
+[2026-03-25 22:03:16] [ai.engine         ] [INFO   ] Intent: simple_command for: 'search elevenlabs in brower'
+[2026-03-25 22:03:20] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "search_web",
+    "target": "elevenlabs"
+}
+[2026-03-25 22:03:20] [core.router       ] [INFO   ] Routing command: search_web -> elevenlabs
+[2026-03-25 22:03:20] [exec.web_automation] [INFO   ] Web search: elevenlabs
+[2026-03-25 22:03:20] [core.router       ] [INFO   ] Command executed: search_web -> True
+[2026-03-25 22:03:20] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:03:20] [voice.tts         ] [DEBUG  ] Queued speech: Searching for: elevenlabs
+[2026-03-25 22:03:20] [voice.tts         ] [DEBUG  ] Speaking: Searching for: elevenlabs...
+[2026-03-25 22:27:39] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 22:27:39] [jarvis.main       ] [INFO   ]   JARVIS v1.0.0 — Initializing...
+[2026-03-25 22:27:39] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 22:27:41] [exec.executor     ] [INFO   ] Initializing executor — registering commands...
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'open_application' -> open_application
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'close_application' -> close_application
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'focus_application' -> focus_application
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'kill_process' -> kill_process
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'create_file' -> create_file
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'delete_file' -> delete_file
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'delete_folder' -> delete_folder
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'copy_file' -> copy_file
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'move_file' -> move_file
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'list_files' -> list_files
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'system_shutdown' -> system_shutdown
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'system_restart' -> system_restart
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'system_sleep' -> system_sleep
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'system_lock' -> system_lock
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'volume_set' -> volume_set
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'volume_mute' -> volume_mute
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'get_system_info' -> get_system_info
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'get_time' -> get_time
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'take_screenshot' -> take_screenshot
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'empty_recycle_bin' -> empty_recycle_bin
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'open_url' -> open_url
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'search_web' -> search_web
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'play_youtube' -> play_youtube
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'click_at' -> click_at
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'double_click' -> double_click
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'right_click' -> right_click
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'move_mouse' -> move_mouse
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'scroll' -> scroll_screen
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'type_text' -> type_text
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'press_key' -> press_key
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'hotkey' -> hotkey_press
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'focus_window' -> focus_window
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'minimize_window' -> minimize_window
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'maximize_window' -> maximize_window
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'resize_window' -> resize_window
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'close_window' -> close_window
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'list_windows' -> list_windows
+[2026-03-25 22:27:41] [exec.screen_control] [INFO   ] Screen control commands registered
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'respond' -> respond_command
+[2026-03-25 22:27:41] [exec.executor     ] [INFO   ] Registered 38 actions: ['open_application', 'close_application', 'focus_application', 'kill_process', 'create_file', 'delete_file', 'delete_folder', 'copy_file', 'move_file', 'list_files', 'system_shutdown', 'system_restart', 'system_sleep', 'system_lock', 'volume_set', 'volume_mute', 'get_system_info', 'get_time', 'take_screenshot', 'empty_recycle_bin', 'open_url', 'search_web', 'play_youtube', 'click_at', 'double_click', 'right_click', 'move_mouse', 'scroll', 'type_text', 'press_key', 'hotkey', 'focus_window', 'minimize_window', 'maximize_window', 'resize_window', 'close_window', 'list_windows', 'respond']
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'tell_joke' -> tell_joke
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'coin_flip' -> coin_flip
+[2026-03-25 22:27:41] [core.command_schema] [DEBUG  ] Registered action: 'roll_dice' -> roll_dice
+[2026-03-25 22:27:41] [plugins.loader    ] [INFO   ] Loaded plugin: sample_plugin
+[2026-03-25 22:27:41] [plugins.loader    ] [INFO   ] Loaded 1 plugin(s)
+[2026-03-25 22:27:41] [memory.database   ] [INFO   ] Database initialized: C:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-25 22:27:41] [jarvis.main       ] [INFO   ] Memory system initialized
+[2026-03-25 22:27:41] [voice.tts         ] [INFO   ] TTS worker started
+[2026-03-25 22:27:41] [jarvis.main       ] [INFO   ] TTS engine started
+[2026-03-25 22:27:44] [ai.local_llm      ] [INFO   ] Ollama available with model: mistral
+[2026-03-25 22:28:01] [ai.cloud_llm      ] [INFO   ] Gemini client initialized
+[2026-03-25 22:28:01] [jarvis.main       ] [INFO   ] Local LLM (Ollama): ✓ Available
+[2026-03-25 22:28:01] [jarvis.main       ] [INFO   ] Cloud LLM (Gemini): ✓ Available
+[2026-03-25 22:28:02] [jarvis.main       ] [WARNING] Whisper preload skipped: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:28:02] [ui.tray_icon      ] [INFO   ] System tray initialized
+[2026-03-25 22:28:02] [voice.wake_word   ] [INFO   ] Wake word detection started (whisper fallback)
+[2026-03-25 22:28:02] [jarvis.main       ] [INFO   ] JARVIS is ready!
+[2026-03-25 22:28:02] [jarvis.main       ] [INFO   ] Press ctrl+shift+j to toggle assistant
+[2026-03-25 22:28:02] [jarvis.main       ] [INFO   ] Global hotkey registered: ctrl+shift+j
+[2026-03-25 22:28:03] [voice.wake_word   ] [INFO   ] Whisper-based wake word detection active (say 'Hey Jarvis')
+[2026-03-25 22:28:10] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:11] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:11] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:28:11] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:28:11] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:17] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:17] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:28:17] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:28:17] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:31] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'open youtube'
+[2026-03-25 22:28:31] [ai.engine         ] [INFO   ] Intent: simple_command for: 'open youtube'
+[2026-03-25 22:28:39] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "youtube"
+}
+[2026-03-25 22:28:39] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:39] [core.router       ] [INFO   ] Routing command: open_application -> youtube
+[2026-03-25 22:28:39] [exec.app_control  ] [INFO   ] Focused existing window: (16) Dhurandhar Actor’s Open Challenge to Dhruv Rathee…😨, Ranveer Singh Sorry, UK07 Rider, Badshah, RCB - YouTube - Google Chrome
+[2026-03-25 22:28:39] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 22:28:39] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:28:39] [voice.tts         ] [DEBUG  ] Queued speech: Focused existing youtube window.
+[2026-03-25 22:28:39] [voice.tts         ] [DEBUG  ] Speaking: Focused existing youtube window....
+[2026-03-25 22:28:39] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:28:42] [voice.tts         ] [INFO   ] pygame mixer initialized for TTS playback
+[2026-03-25 22:28:59] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'like the  video'
+[2026-03-25 22:28:59] [ai.engine         ] [INFO   ] Intent: conversational for: 'like the  video'
+[2026-03-25 22:29:04] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_url",
+    "target": "https://www.youtube.com/watch?v=<video_id>"
+}
+[2026-03-25 22:29:04] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:04] [core.router       ] [INFO   ] Routing command: open_url -> https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:04] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:04] [exec.web_automation] [INFO   ] Opened URL: https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:04] [core.router       ] [INFO   ] Command executed: open_url -> True
+[2026-03-25 22:29:04] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:29:04] [voice.tts         ] [DEBUG  ] Queued speech: Opened https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:04] [voice.tts         ] [DEBUG  ] Speaking: Opened https://www.youtube.com/watch?v=<video_id>...
+[2026-03-25 22:29:04] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:29:04] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:29:04] [voice.tts         ] [INFO   ] pyttsx3 fallback engine initialized
+[2026-03-25 22:29:32] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play brand new day'
+[2026-03-25 22:29:32] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play brand new day'
+[2026-03-25 22:29:36] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "play_youtube",
+    "target": "brand new day"
+}
+[2026-03-25 22:29:36] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:36] [core.router       ] [INFO   ] Routing command: play_youtube -> brand new day
+[2026-03-25 22:29:36] [exec.web_automation] [INFO   ] YouTube search: brand new day
+[2026-03-25 22:29:36] [core.router       ] [INFO   ] Command executed: play_youtube -> True
+[2026-03-25 22:29:36] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:29:36] [voice.tts         ] [DEBUG  ] Queued speech: Searching YouTube for: brand new day
+[2026-03-25 22:29:36] [voice.tts         ] [DEBUG  ] Speaking: Searching YouTube for: brand new day...
+[2026-03-25 22:29:36] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:36] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:29:36] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:29:47] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play'
+[2026-03-25 22:29:47] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play'
+[2026-03-25 22:29:52] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_url",
+    "target": "https://www.youtube.com/watch?v=<video_id>"
+}
+[2026-03-25 22:29:52] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:52] [core.router       ] [INFO   ] Routing command: open_url -> https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:52] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:29:52] [exec.web_automation] [INFO   ] Opened URL: https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:52] [core.router       ] [INFO   ] Command executed: open_url -> True
+[2026-03-25 22:29:52] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:29:52] [voice.tts         ] [DEBUG  ] Queued speech: Opened https://www.youtube.com/watch?v=<video_id>
+[2026-03-25 22:29:52] [voice.tts         ] [DEBUG  ] Speaking: Opened https://www.youtube.com/watch?v=<video_id>...
+[2026-03-25 22:29:52] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:29:52] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:32:21] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'now you have access of my screen'
+[2026-03-25 22:32:21] [ai.engine         ] [INFO   ] Intent: conversational for: 'now you have access of my screen'
+[2026-03-25 22:32:25] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "focus_window",
+    "target": "Desktop"
+}
+[2026-03-25 22:32:25] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:32:25] [core.router       ] [INFO   ] Routing command: focus_window -> Desktop
+[2026-03-25 22:32:25] [core.router       ] [INFO   ] Command executed: focus_window -> False
+[2026-03-25 22:32:25] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:32:25] [voice.tts         ] [DEBUG  ] Queued speech: No window found matching 'Desktop'.
+[2026-03-25 22:32:25] [voice.tts         ] [DEBUG  ] Speaking: No window found matching 'Desktop'....
+[2026-03-25 22:32:25] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:32:25] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:32:25] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:32:57] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:32:57] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:32:57] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:32:57] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:33:29] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'can you type in chatgpt chat hi'
+[2026-03-25 22:33:29] [ai.engine         ] [INFO   ] Intent: conversational for: 'can you type in chatgpt chat hi'
+[2026-03-25 22:33:33] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "hi"
+}
+[2026-03-25 22:33:33] [voice.tts         ] [DEBUG  ] Queued speech: hi
+[2026-03-25 22:33:33] [voice.tts         ] [DEBUG  ] Speaking: hi...
+[2026-03-25 22:33:33] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:33:33] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:33:47] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:35:41] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:35:56] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play the first video'
+[2026-03-25 22:35:56] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play the first video'
+[2026-03-25 22:36:01] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_url",
+    "target": "https://www.youtube.com/results?search_query=first+video"
+}
+[2026-03-25 22:36:01] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:36:01] [core.router       ] [INFO   ] Routing command: open_url -> https://www.youtube.com/results?search_query=first+video
+[2026-03-25 22:36:01] [exec.web_automation] [INFO   ] Opened URL: https://www.youtube.com/results?search_query=first+video
+[2026-03-25 22:36:01] [core.router       ] [INFO   ] Command executed: open_url -> True
+[2026-03-25 22:36:01] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:36:01] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:36:01] [voice.tts         ] [DEBUG  ] Queued speech: Opened https://www.youtube.com/results?search_query=first+vi
+[2026-03-25 22:36:01] [voice.tts         ] [DEBUG  ] Speaking: Opened https://www.youtube.com/results?search_query=first+video...
+[2026-03-25 22:36:01] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:36:01] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:36:11] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play'
+[2026-03-25 22:36:11] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play'
+[2026-03-25 22:36:15] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_url",
+    "target": "<video_id>"
+}
+[2026-03-25 22:36:15] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:36:15] [core.router       ] [INFO   ] Routing command: open_url -> <video_id>
+[2026-03-25 22:36:15] [exec.web_automation] [INFO   ] Opened URL: https://<video_id>
+[2026-03-25 22:36:15] [core.router       ] [INFO   ] Command executed: open_url -> True
+[2026-03-25 22:36:15] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:36:15] [voice.tts         ] [DEBUG  ] Queued speech: Opened https://<video_id>
+[2026-03-25 22:36:15] [voice.tts         ] [DEBUG  ] Speaking: Opened https://<video_id>...
+[2026-03-25 22:36:15] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:36:15] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:36:15] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:37:00] [ai.classifier     ] [DEBUG  ] Classified as complex_reasoning: 'why you are not playing any video just opening and searching'
+[2026-03-25 22:37:00] [ai.engine         ] [INFO   ] Intent: complex_reasoning for: 'why you are not playing any video just opening and searching'
+[2026-03-25 22:37:10] [ai.cloud_llm      ] [DEBUG  ] Cloud LLM (gemini-2.5-flash): {
+    "action": "play_youtube",
+    "target": "first video"
+}
+[2026-03-25 22:37:10] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:37:10] [core.router       ] [INFO   ] Routing command: play_youtube -> first video
+[2026-03-25 22:37:10] [exec.web_automation] [INFO   ] YouTube search: first video
+[2026-03-25 22:37:10] [core.router       ] [INFO   ] Command executed: play_youtube -> True
+[2026-03-25 22:37:10] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:37:11] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:37:11] [voice.tts         ] [DEBUG  ] Queued speech: Searching YouTube for: first video
+[2026-03-25 22:37:11] [voice.tts         ] [DEBUG  ] Speaking: Searching YouTube for: first video...
+[2026-03-25 22:37:11] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:37:11] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:37:27] [ai.classifier     ] [DEBUG  ] Classified as complex_reasoning: 'explain me why you are not playing any video just opening an'
+[2026-03-25 22:37:27] [ai.engine         ] [INFO   ] Intent: complex_reasoning for: 'explain me why you are not playing any video just opening and searching'
+[2026-03-25 22:37:34] [ai.cloud_llm      ] [DEBUG  ] Cloud LLM (gemini-2.5-flash): {
+    "action": "respond",
+    "target": "My apologies. I previously used `open_url` which opens the video page, instead of `play_youtube` which is designed to directly play the video. I will ensure t
+[2026-03-25 22:37:34] [voice.tts         ] [DEBUG  ] Queued speech: My apologies. I previously used `open_url` which opens the v
+[2026-03-25 22:37:34] [voice.tts         ] [DEBUG  ] Speaking: My apologies. I previously used `open_url` which opens the video page, instead o...
+[2026-03-25 22:37:34] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:37:34] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:38:21] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'play_first_youtube'
+[2026-03-25 22:38:21] [ai.engine         ] [INFO   ] Intent: conversational for: 'play_first_youtube'
+[2026-03-25 22:38:25] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "play_youtube",
+    "target": "first video"
+}
+[2026-03-25 22:38:25] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:38:25] [core.router       ] [INFO   ] Routing command: play_youtube -> first video
+[2026-03-25 22:38:25] [exec.web_automation] [INFO   ] YouTube search: first video
+[2026-03-25 22:38:25] [core.router       ] [INFO   ] Command executed: play_youtube -> True
+[2026-03-25 22:38:25] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:38:25] [voice.tts         ] [DEBUG  ] Queued speech: Searching YouTube for: first video
+[2026-03-25 22:38:25] [voice.tts         ] [DEBUG  ] Speaking: Searching YouTube for: first video...
+[2026-03-25 22:38:25] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:38:25] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:38:25] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:38:35] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play'
+[2026-03-25 22:38:35] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play'
+[2026-03-25 22:38:39] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "play_youtube",
+    "target": "first video"
+}
+[2026-03-25 22:38:39] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:38:39] [core.router       ] [INFO   ] Routing command: play_youtube -> first video
+[2026-03-25 22:38:39] [exec.web_automation] [INFO   ] YouTube search: first video
+[2026-03-25 22:38:39] [core.router       ] [INFO   ] Command executed: play_youtube -> True
+[2026-03-25 22:38:40] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 22:38:40] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:38:40] [voice.tts         ] [DEBUG  ] Queued speech: Searching YouTube for: first video
+[2026-03-25 22:38:40] [voice.tts         ] [DEBUG  ] Speaking: Searching YouTube for: first video...
+[2026-03-25 22:38:40] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:38:40] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:43:28] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:43:29] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:43:29] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 126] The specified module could not be found. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.
+[2026-03-25 22:43:29] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:45:45] [ai.classifier     ] [DEBUG  ] Default classified as complex_reasoning (long): '22:43:29] [ui.main_window ] [error ] voice worker error: [wi'
+[2026-03-25 22:45:45] [ai.engine         ] [INFO   ] Intent: complex_reasoning for: '22:43:29] [ui.main_window ] [ERROR ] Voice worker error: [WinError 126] The spec'
+[2026-03-25 22:45:48] [ai.cloud_llm      ] [DEBUG  ] Cloud LLM (gemini-2.5-flash): {
+    "action": "respond",
+    "target": "I have noted the error message regarding the voice worker and the missing DLL. Please let me know if you have another command for me."
+}
+[2026-03-25 22:45:48] [voice.tts         ] [DEBUG  ] Queued speech: I have noted the error message regarding the voice worker an
+[2026-03-25 22:45:48] [voice.tts         ] [DEBUG  ] Speaking: I have noted the error message regarding the voice worker and the missing DLL. P...
+[2026-03-25 22:45:48] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:45:48] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:46:15] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'how to fix this'
+[2026-03-25 22:46:15] [ai.engine         ] [INFO   ] Intent: conversational for: 'how to fix this'
+[2026-03-25 22:46:20] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:46:22] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 22:46:32] [ai.local_llm      ] [WARNING] Local LLM timed out
+[2026-03-25 22:46:36] [ai.cloud_llm      ] [DEBUG  ] Cloud LLM (gemini-2.5-flash-lite): {
+    "action": "respond",
+    "target": "This error, \"[WinError 126] The specified module could not be found. Error loading 'C:\\Users\\deven\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Pyth
+[2026-03-25 22:46:36] [voice.tts         ] [DEBUG  ] Queued speech: This error, "[WinError 126] The specified module could not b
+[2026-03-25 22:46:36] [voice.tts         ] [DEBUG  ] Speaking: This error, "[WinError 126] The specified module could not be found. Error loadi...
+[2026-03-25 22:46:36] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 22:46:36] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 22:48:41] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:10:26] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 23:10:26] [jarvis.main       ] [INFO   ]   JARVIS v1.0.0 — Initializing...
+[2026-03-25 23:10:26] [jarvis.main       ] [INFO   ] ==================================================
+[2026-03-25 23:10:30] [exec.executor     ] [INFO   ] Initializing executor — registering commands...
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'open_application' -> open_application
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'close_application' -> close_application
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'focus_application' -> focus_application
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'kill_process' -> kill_process
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'create_file' -> create_file
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'delete_file' -> delete_file
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'delete_folder' -> delete_folder
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'copy_file' -> copy_file
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'move_file' -> move_file
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'list_files' -> list_files
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'system_shutdown' -> system_shutdown
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'system_restart' -> system_restart
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'system_sleep' -> system_sleep
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'system_lock' -> system_lock
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'volume_set' -> volume_set
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'volume_mute' -> volume_mute
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'get_system_info' -> get_system_info
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'get_time' -> get_time
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'take_screenshot' -> take_screenshot
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'empty_recycle_bin' -> empty_recycle_bin
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'open_url' -> open_url
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'search_web' -> search_web
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'play_youtube' -> play_youtube
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'click_at' -> click_at
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'double_click' -> double_click
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'right_click' -> right_click
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'move_mouse' -> move_mouse
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'scroll' -> scroll_screen
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'type_text' -> type_text
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'press_key' -> press_key
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'hotkey' -> hotkey_press
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'focus_window' -> focus_window
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'minimize_window' -> minimize_window
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'maximize_window' -> maximize_window
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'resize_window' -> resize_window
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'close_window' -> close_window
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'list_windows' -> list_windows
+[2026-03-25 23:10:30] [exec.screen_control] [INFO   ] Screen control commands registered
+[2026-03-25 23:10:30] [core.command_schema] [DEBUG  ] Registered action: 'respond' -> respond_command
+[2026-03-25 23:10:30] [exec.executor     ] [INFO   ] Registered 38 actions: ['open_application', 'close_application', 'focus_application', 'kill_process', 'create_file', 'delete_file', 'delete_folder', 'copy_file', 'move_file', 'list_files', 'system_shutdown', 'system_restart', 'system_sleep', 'system_lock', 'volume_set', 'volume_mute', 'get_system_info', 'get_time', 'take_screenshot', 'empty_recycle_bin', 'open_url', 'search_web', 'play_youtube', 'click_at', 'double_click', 'right_click', 'move_mouse', 'scroll', 'type_text', 'press_key', 'hotkey', 'focus_window', 'minimize_window', 'maximize_window', 'resize_window', 'close_window', 'list_windows', 'respond']
+[2026-03-25 23:10:31] [core.command_schema] [DEBUG  ] Registered action: 'tell_joke' -> tell_joke
+[2026-03-25 23:10:31] [core.command_schema] [DEBUG  ] Registered action: 'coin_flip' -> coin_flip
+[2026-03-25 23:10:31] [core.command_schema] [DEBUG  ] Registered action: 'roll_dice' -> roll_dice
+[2026-03-25 23:10:31] [plugins.loader    ] [INFO   ] Loaded plugin: sample_plugin
+[2026-03-25 23:10:31] [plugins.loader    ] [INFO   ] Loaded 1 plugin(s)
+[2026-03-25 23:10:31] [memory.database   ] [INFO   ] Database initialized: C:\Users\deven\Downloads\JARVIS\data\jarvis.db
+[2026-03-25 23:10:31] [jarvis.main       ] [INFO   ] Memory system initialized
+[2026-03-25 23:10:31] [voice.tts         ] [INFO   ] TTS worker started
+[2026-03-25 23:10:31] [jarvis.main       ] [INFO   ] TTS engine started
+[2026-03-25 23:10:34] [ai.local_llm      ] [INFO   ] Ollama available with model: mistral
+[2026-03-25 23:10:52] [ai.cloud_llm      ] [INFO   ] Gemini client initialized
+[2026-03-25 23:10:52] [jarvis.main       ] [INFO   ] Local LLM (Ollama): ✓ Available
+[2026-03-25 23:10:52] [jarvis.main       ] [INFO   ] Cloud LLM (Gemini): ✓ Available
+[2026-03-25 23:10:57] [ui.tray_icon      ] [INFO   ] System tray initialized
+[2026-03-25 23:10:57] [voice.wake_word   ] [INFO   ] Wake word detection started (whisper fallback)
+[2026-03-25 23:10:58] [jarvis.main       ] [INFO   ] JARVIS is ready!
+[2026-03-25 23:10:58] [jarvis.main       ] [INFO   ] Press ctrl+shift+j to toggle assistant
+[2026-03-25 23:10:58] [jarvis.main       ] [INFO   ] Global hotkey registered: ctrl+shift+j
+[2026-03-25 23:10:58] [voice.wake_word   ] [INFO   ] Whisper-based wake word detection active (say 'Hey Jarvis')
+[2026-03-25 23:11:19] [jarvis.main       ] [WARNING] Whisper preload skipped: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:11:21] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:11:23] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:11:41] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:11:41] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:11:41] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:11:55] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:12:12] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:12:12] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:12:12] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:12:24] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:12:41] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:12:44] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:13:01] [ui.main_window    ] [ERROR  ] Voice worker error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:13:01] [ui.main_window    ] [WARNING] Voice: Voice error: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "C:\Users\deven\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\c10.dll" or one of its dependencies.
+[2026-03-25 23:13:01] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:13:27] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'styu'
+[2026-03-25 23:13:27] [ai.engine         ] [INFO   ] Intent: conversational for: 'STYU'
+[2026-03-25 23:13:37] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "Welcome to JARVIS! I am your powerful AI desktop assistant. I can control the mouse, keyboard, windows, applications, files, and system settings. I am always 
+[2026-03-25 23:13:37] [voice.tts         ] [DEBUG  ] Queued speech: Welcome to JARVIS! I am your powerful AI desktop assistant. 
+[2026-03-25 23:13:37] [voice.tts         ] [DEBUG  ] Speaking: Welcome to JARVIS! I am your powerful AI desktop assistant. I can control the mo...
+[2026-03-25 23:13:40] [voice.tts         ] [INFO   ] pygame mixer initialized for TTS playback
+[2026-03-25 23:14:03] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'stfu and open whatsapp'
+[2026-03-25 23:14:03] [ai.engine         ] [INFO   ] Intent: conversational for: 'STFU and open whatsapp'
+[2026-03-25 23:14:07] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "whatsapp"
+}
+[2026-03-25 23:14:07] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:14:07] [core.router       ] [INFO   ] Routing command: open_application -> whatsapp
+[2026-03-25 23:14:07] [exec.app_control  ] [INFO   ] Focused existing window: WhatsApp
+[2026-03-25 23:14:07] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 23:14:07] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 23:14:07] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:14:07] [voice.tts         ] [DEBUG  ] Queued speech: Focused existing whatsapp window.
+[2026-03-25 23:14:07] [voice.tts         ] [DEBUG  ] Speaking: Focused existing whatsapp window....
+[2026-03-25 23:14:07] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 23:14:07] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 23:14:10] [voice.tts         ] [INFO   ] pyttsx3 fallback engine initialized
+[2026-03-25 23:14:40] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'open spotify'
+[2026-03-25 23:14:40] [ai.engine         ] [INFO   ] Intent: simple_command for: 'open spotify'
+[2026-03-25 23:14:44] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "spotify"
+}
+[2026-03-25 23:14:44] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:14:44] [core.router       ] [INFO   ] Routing command: open_application -> spotify
+[2026-03-25 23:14:44] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:14:45] [exec.app_control  ] [INFO   ] Opened app via startfile: spotify
+[2026-03-25 23:14:45] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 23:14:45] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 23:14:45] [voice.tts         ] [DEBUG  ] Queued speech: Opened spotify.
+[2026-03-25 23:14:45] [voice.tts         ] [DEBUG  ] Speaking: Opened spotify....
+[2026-03-25 23:14:45] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 23:14:45] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 23:15:07] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'and play'
+[2026-03-25 23:15:07] [ai.engine         ] [INFO   ] Intent: simple_command for: 'and play'
+[2026-03-25 23:15:11] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "spotify"
+}
+[2026-03-25 23:15:11] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:15:11] [core.router       ] [INFO   ] Routing command: open_application -> spotify
+[2026-03-25 23:15:11] [exec.app_control  ] [INFO   ] Focused existing window: Spotify Free
+[2026-03-25 23:15:11] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 23:15:11] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 23:15:11] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:15:11] [voice.tts         ] [DEBUG  ] Queued speech: Focused existing spotify window.
+[2026-03-25 23:15:11] [voice.tts         ] [DEBUG  ] Speaking: Focused existing spotify window....
+[2026-03-25 23:15:11] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 23:15:11] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 23:15:57] [ai.classifier     ] [DEBUG  ] Classified as simple_command: 'play song on spotify'
+[2026-03-25 23:15:57] [ai.engine         ] [INFO   ] Intent: simple_command for: 'play song on spotify'
+[2026-03-25 23:16:01] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "play",
+    "target": "spotify"
+}
+[2026-03-25 23:16:01] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:16:01] [core.router       ] [INFO   ] Routing command: play -> spotify
+[2026-03-25 23:16:01] [core.router       ] [WARNING] No handler for action: play
+[2026-03-25 23:16:01] [voice.tts         ] [DEBUG  ] Queued speech: Unknown action: 'play'. Available: ['open_application', 'clo
+[2026-03-25 23:16:01] [voice.tts         ] [DEBUG  ] Speaking: Unknown action: 'play'. Available: ['open_application', 'close_application', 'fo...
+[2026-03-25 23:16:01] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 23:16:01] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 23:16:01] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:16:49] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:16:54] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:17:19] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'msg hi on whatsapp to paarth'
+[2026-03-25 23:17:19] [ai.engine         ] [INFO   ] Intent: conversational for: 'msg hi on whatsapp to paarth'
+[2026-03-25 23:17:23] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "open_application",
+    "target": "whatsapp"
+}
+[2026-03-25 23:17:23] [core.router       ] [INFO   ] Routing command: open_application -> whatsapp
+[2026-03-25 23:17:23] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:17:23] [exec.app_control  ] [INFO   ] Focused existing window: WhatsApp
+[2026-03-25 23:17:23] [core.router       ] [INFO   ] Command executed: open_application -> True
+[2026-03-25 23:17:23] [core.event_bus    ] [DEBUG  ] No handlers for event 'command_result'
+[2026-03-25 23:17:23] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-25 23:17:23] [voice.tts         ] [DEBUG  ] Queued speech: Focused existing whatsapp window.
+[2026-03-25 23:17:23] [voice.tts         ] [DEBUG  ] Speaking: Focused existing whatsapp window....
+[2026-03-25 23:17:23] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-25 23:17:23] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-25 23:18:04] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 21:03:47] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 21:03:51] [ai.classifier     ] [DEBUG  ] Classified as conversational: 'hey'
+[2026-03-26 21:03:51] [ai.engine         ] [INFO   ] Intent: conversational for: 'hey'
+[2026-03-26 21:04:05] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "Hi! How can I assist you today?"
+}
+[2026-03-26 21:04:05] [voice.tts         ] [DEBUG  ] Queued speech: Hi! How can I assist you today?
+[2026-03-26 21:04:05] [voice.tts         ] [DEBUG  ] Speaking: Hi! How can I assist you today?...
+[2026-03-26 21:04:05] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-26 21:04:05] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-26 21:04:19] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'you can work offline also'
+[2026-03-26 21:04:19] [ai.engine         ] [INFO   ] Intent: conversational for: 'you can work offline also'
+[2026-03-26 21:04:26] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "You are correct. I am JARVIS, a powerful AI desktop assistant with FULL system control. I can control the mouse, keyboard, windows, applications, files, and s
+[2026-03-26 21:04:26] [voice.tts         ] [DEBUG  ] Queued speech: You are correct. I am JARVIS, a powerful AI desktop assistan
+[2026-03-26 21:04:26] [voice.tts         ] [DEBUG  ] Speaking: You are correct. I am JARVIS, a powerful AI desktop assistant with FULL system c...
+[2026-03-26 21:04:26] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-26 21:04:26] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-26 21:04:51] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'show me demo'
+[2026-03-26 21:04:51] [ai.engine         ] [INFO   ] Intent: conversational for: 'show me demo'
+[2026-03-26 21:04:56] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "Here is a demonstration of JARVIS's capabilities:"
+}
+[2026-03-26 21:04:56] [voice.tts         ] [DEBUG  ] Queued speech: Here is a demonstration of JARVIS's capabilities:
+[2026-03-26 21:04:56] [voice.tts         ] [DEBUG  ] Speaking: Here is a demonstration of JARVIS's capabilities:...
+[2026-03-26 21:04:56] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-26 21:04:56] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-26 21:05:14] [ai.classifier     ] [DEBUG  ] Default classified as conversational (short): 'show'
+[2026-03-26 21:05:14] [ai.engine         ] [INFO   ] Intent: conversational for: 'show'
+[2026-03-26 21:05:18] [ai.local_llm      ] [DEBUG  ] Local LLM response: {
+    "action": "respond",
+    "target": "Here is a demonstration of JARVIS's capabilities:"
+}
+[2026-03-26 21:05:18] [voice.tts         ] [DEBUG  ] Queued speech: Here is a demonstration of JARVIS's capabilities:
+[2026-03-26 21:05:18] [voice.tts         ] [DEBUG  ] Speaking: Here is a demonstration of JARVIS's capabilities:...
+[2026-03-26 21:05:18] [voice.tts         ] [ERROR  ] edge-tts synthesis error: [Errno 13] Permission denied: 'C:\\Users\\deven\\AppData\\Local\\Temp\\jarvis_tts.mp3'
+[2026-03-26 21:05:18] [voice.tts         ] [WARNING] edge-tts failed, falling back to pyttsx3
+[2026-03-26 21:05:39] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 21:07:39] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 21:07:42] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 22:09:00] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
+[2026-03-26 22:09:12] [ui.sound_effects  ] [DEBUG  ] Sound effect skipped: Array must be 2-dimensional for stereo mixer
