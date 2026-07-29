@@ -176,6 +176,3 @@ Edit `config.py` or `.env` to customize:
 
 ---
 
-## 📄 License
-
-MIT License — See [LICENSE](LICENSE) for details.
